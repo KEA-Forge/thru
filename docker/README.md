@@ -133,3 +133,17 @@ docker compose up -d
 ```
 
 Your `data/` and `programs/` volumes are preserved.
+
+## KEA Forge Ecosystem
+
+- [ThruScan](https://thruscan.net) — block explorer for the Thru network
+- [KEA Wallet](https://keawallet.com) — wallet for the Thru network
+- [Faucet](https://faucet.thruscan.net) — get tokens and try it out
+
+## Community
+
+- [Telegram](https://t.me/thru_chat) — join the community chat
+
+## Author
+
+Follow [@_anvme_](https://x.com/_anvme_) on X

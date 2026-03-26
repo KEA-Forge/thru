@@ -501,4 +501,13 @@ if [ "$NEED_PATH_HINT" = true ]; then
     printf "\n"
 fi
 
+printf "  ${BOLD}KEA Forge Ecosystem:${NC}\n"
+printf "    ThruScan (explorer)   https://thruscan.net\n"
+printf "    KEA Wallet            https://keawallet.com\n"
+printf "    Faucet                https://faucet.thruscan.net\n"
+printf "\n"
+printf "  ${BOLD}Community:${NC}  https://t.me/thru_chat\n"
+printf "  ${BOLD}Author:${NC}     https://x.com/_anvme_\n"
+printf "\n"
+
 } # End of { } wrapper — protects against partial curl download

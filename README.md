@@ -75,3 +75,17 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 # Install thru
 cargo install thru
 ```
+
+## KEA Forge Ecosystem
+
+- [ThruScan](https://thruscan.net) — block explorer for the Thru network
+- [KEA Wallet](https://keawallet.com) — wallet for the Thru network
+- [Faucet](https://faucet.thruscan.net) — get tokens and try it out
+
+## Community
+
+- [Telegram](https://t.me/thru_chat) — join the community chat
+
+## Author
+
+Follow [@_anvme_](https://x.com/_anvme_) on X

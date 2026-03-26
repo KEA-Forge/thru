@@ -36,6 +36,15 @@ if ls /ssh-keys/*.pub >/dev/null 2>&1; then
 fi
 
 echo "[entrypoint] thru-cli ready"
+echo ""
+echo "  KEA Forge Ecosystem:"
+echo "    ThruScan (explorer)   https://thruscan.net"
+echo "    KEA Wallet            https://keawallet.com"
+echo "    Faucet                https://faucet.thruscan.net"
+echo ""
+echo "  Community:  https://t.me/thru_chat"
+echo "  Author:     https://x.com/_anvme_"
+echo ""
 
 # Start SSH daemon and keep container alive
 /usr/sbin/sshd
