@@ -1,0 +1,11 @@
+# User data — contains private keys, SSH passwords
+data/*
+!data/.gitkeep
+
+# SSH public keys (user-specific)
+ssh-keys/*
+!ssh-keys/.gitkeep
+
+# User programs (build artifacts, source code)
+programs/*
+!programs/.gitkeep

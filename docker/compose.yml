@@ -1,0 +1,25 @@
+services:
+  thru-cli:
+    build: .
+    platform: linux/amd64
+    container_name: thru-workstation
+    restart: unless-stopped
+    ports:
+      - "2222:22"
+    volumes:
+      - ./data:/home/thru/.thru
+      - ./ssh-keys:/ssh-keys:ro
+      - ./programs:/home/thru/programs
+    mem_limit: 2g
+    mem_reservation: 128m
+    cpus: 2.0
+    healthcheck:
+      test: ["CMD", "pgrep", "sshd"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
